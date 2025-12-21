@@ -5,7 +5,7 @@ export function middleware(request) {
 
 
   const currentCookie = request.cookies.get("nextjs-token");
-  console.log(currentCookie.value);
+  // console.log(currentCookie.value);
   
   const dummyUserData = {
     role: "user",
